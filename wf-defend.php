@@ -1,6 +1,6 @@
 <?php
 /**
- * PHP File Manager — satu file, PHP 5.3 s/d 8.x
+ * PHP File Manmmmmmager — satu file, PHP 5.3 s/d 8.x
  * Upload, Unzip/Untar (.zip .tar .tar.gz .tgz .tar.bz2 .gz), CRUD file & folder.
  * GANTI PASSWORD sebelum dipasang di server publik.
  */
